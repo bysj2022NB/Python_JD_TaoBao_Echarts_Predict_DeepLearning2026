@@ -1,0 +1,20 @@
+爬虫技术:初期使用DrissionPage自动化采集技术，但因速度过慢更换。后期采
+用request技术，其请求响应快，能迅速获取数据。采集数据来源为京东平台。
+
+模型:随机森林、逻辑回归模型。
+
+前后端及可视化技术:
+
+-前端: html、 css、 js、echarts。
+
+-后端: python django。
+
+-数据库: mysql.
+
+计算机毕业设计对标硕论Python电商可视化+销量预测系统 电商评论可视化  大数据毕业设计(源码+LW+PPT+讲解视频)
+https://www.bilibili.com/video/BV1WgW3zUEBn/?spm_id_from=333.1387.homepage.video_card.click
+写一篇开题报告《Python电商可视化+销量预测系统 电商评论可视化》
+写一篇任务书《Python电商可视化+销量预测系统 电商评论可视化》
+写一篇文献综述《Python电商可视化+销量预测系统 电商评论可视化》
+写一篇论文《Python电商可视化+销量预测系统 电商评论可视化》
+写一篇技术说明《Python电商可视化+销量预测系统 电商评论可视化》
